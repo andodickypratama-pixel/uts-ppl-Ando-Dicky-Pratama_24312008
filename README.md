@@ -8,12 +8,12 @@ Repositori ini dibuat untuk memenuhi tugas UTS mata kuliah PPL dengan materi **M
 |---|---|
 | Nama | Ando Dicky Pratama |
 | NIM | 24312008 |
-| Kelas | [Kelas] |
-| Dosen Pengampu | [Nama Dosen] |
+| Kelas | [PPL IF 23 A] |
+| Dosen Pengampu |  Reflan Nuari, M.Kom. |
 
 ## Deskripsi Proyek
 
-[Jelaskan proyek dalam 2-3 kalimat: aplikasi apa, untuk siapa, dan masalah apa yang diselesaikan.]
+Proyek ini merupakan latihan pengelolaan repositori GitHub untuk UTS PPL, meliputi pembuatan Issue, pemberian label, serta commit dan push.
 
 ## Tujuan
 
